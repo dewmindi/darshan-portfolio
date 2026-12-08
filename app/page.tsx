@@ -1,12 +1,11 @@
 "use client"
 import Header from "@/components/header"
-import Hero from "@/components/hero"
-import NewHero from "@/components/NewHero"
+import HeroSection from "@/components/HeroSection"
 import PartnersSection from "@/components/PartnerSection"
 
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
-import { Phone, Mail, MapPin, Scale, Users, Globe, Heart, Award, CheckCircle } from "lucide-react"
+import { Phone, Scale, Users, Globe, Heart, Award, CheckCircle } from "lucide-react"
 import Image from "next/image"
 import Link from "next/link"
 import { useState } from "react"
@@ -25,7 +24,7 @@ export default function Component() {
 
       <Header />
       {/* Hero Section */}
-      <NewHero />
+      <HeroSection />
       {/* About Section */}
       <section id="about" className="py-16 md:py-12 bg-white">
 
@@ -46,7 +45,7 @@ export default function Component() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="space-y-4 text-gray-700 text-start leading-relaxed text-lg font-robotoCondensed">
               <p className="text-[#a8905e]">
-                Darshan is a highly skilled immigration lawyer with qualifications in Australia and New Zealand,
+                Darshan Rajendren is a highly skilled immigration lawyer with qualifications in Australia and New Zealand,
                 specializing in a wide range of migration matters.
               </p>
               <p>
@@ -184,12 +183,6 @@ export default function Component() {
               "Resident Return visa",
               "Bridging Visas",
             ].map((practice, index) => (
-              // <div
-              //   key={index}
-              //   className="bg-white  border-l-4 border-[#D4AE6E] rounded-md p-4 transition-colors"
-              // >
-              //   <p className="font-medium text-gray-800">{practice}</p>
-              // </div>
               <ul key={index}>
                 <li className=" list-disc text-white text-base font-robotoCondensed">{practice}</li>
               </ul>
@@ -203,7 +196,7 @@ export default function Component() {
         <div className="container mx-auto px-4">
           {/* Main Heading */}
           <h2 className="text-3xl md:text-5xl font-bold text-center text-[#a8905e] mb-16 font-fellFrench leading-tight">
-            Why Darshan Stands Out
+            Why Lawyer Darshan Stands Out
           </h2>
 
           {/* Grid for Feature Cards */}
@@ -384,7 +377,7 @@ export default function Component() {
             {/* Column 1: Logo Section */}
             <div className="flex flex-col items-center md:items-start md:col-span-1">
               <Image
-                src="/logo-white-removebg.png"
+                src="/darshan-lawyers-australia.png"
                 alt="darshan"
                 width={220}     // Adjust width as needed
                 height={40}     // Adjust height as needed
@@ -443,10 +436,10 @@ export default function Component() {
           {/* Copyright Section */}
           <div className="flex flex-col md:flex-row md:justify-between border-t border-gray-700 pt-8 text-center md:text-left text-gray-400 font-robotoCondensed">
             <p>&copy; {new Date().getFullYear()} Copyright Lawyer Darshan. All rights reserved.</p>
-            <Link href="https://dewmindi.online"
+            <Link href="https://dewmindi.com" className="hover:text-[#D4AE6E] mt-2 md:mt-0"
               target="_blank"
               rel="noopener noreferrer">
-              <p> Website By Dew_mindi</p>
+              <p> Designed and Developed by DEWMINDI</p>
             </Link>
           </div>
         </div>
